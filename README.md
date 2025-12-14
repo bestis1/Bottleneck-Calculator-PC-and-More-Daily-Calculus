@@ -1,0 +1,2 @@
+# Bottleneck-Calculator-PC-and-More-Daily-Calculus
+I built the Ultimate All-in-One 21 powerful calculators ✅ PC Builders &amp; Gamers  Bottleneck Calculator: CPU/ PSU Calculator: FPS Calculator: ✅ Shoppers &amp; Budgeters  Discount &amp; Tax Calculators: Loan &amp; Savings Calculators: ✅ Fuel Cost Calculator: Tip &amp; Sales Tax Tools: Date &amp; Age Calculators:. ✅ Health &amp; Personal Planning  BMI Calculator and more
